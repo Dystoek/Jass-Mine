@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="A pixelated romantic game for Jasmin - A Love Story in Pixels">
+    <title>For My Dearest Jasmin 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="title-screen" id="titleScreen">
+            <h1 class="pixel-title">For My Dearest Jasmin</h1>
+            <p class="pixel-subtitle">A Love Story in Pixels</p>
+            <button class="pixel-button" id="startButton">Start Our Story</button>
+        </div>
+
+        <div class="game-screen" id="gameScreen" style="display: none;">
+            <div class="level-header" id="levelHeader"></div>
+            <div class="music-controls">
+                <button class="music-button" id="musicToggle" title="Toggle Music">🎵</button>
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="50" title="Volume">
+            </div>
+            <canvas id="gameCanvas"></canvas>
+            <div class="dialogue-box" id="dialogueBox">
+                <div class="dialogue-text" id="dialogueText">Click to continue...</div>
+                <button class="continue-button" id="continueButton">→</button>
+            </div>
+            <div class="heart-container" id="heartContainer"></div>
+        </div>
+        
+        <!-- Background Music -->
+        <audio id="backgroundMusic" loop preload="auto">
+            <source src="romantic-piano-431010.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <div class="ending-screen" id="endingScreen" style="display: none;">
+            <h1 class="pixel-title">The End</h1>
+            <p class="pixel-subtitle" id="endingText"></p>
+            <button class="pixel-button" id="restartButton">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
